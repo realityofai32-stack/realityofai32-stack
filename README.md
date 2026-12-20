@@ -1,14 +1,9 @@
-<img src="assets/header.png" alt="Gökay: software developer. Native apps, real-time media, web." width="100%">
+### Hi, I'm Gökay 👋
 
-I build software that feels fast and finished: native C++ applications where every frame matters, real-time video and audio, and clean backends and web apps. I like measuring before optimising, testing on real hardware and shipping work people actually use.
+I'm a software developer. I like building software that feels fast and finished: native C++ applications where every frame counts, real-time video and audio, and clean backends and web apps.
 
-<br>
+Right now most of my time goes into **[V7 Player](https://github.com/realityofai32-stack/PS4-IPTV-STREMIO)**, an open-source 4K HDR media player for the PS4, written in C++. It has GPU motion smoothing, picture restoration and its own audio processing, and it has been downloaded thousands of times.
 
-<img src="https://skillicons.dev/icons?i=cpp,c,java,py,ts,postgres,linux,cmake,git&theme=dark&perline=9" alt="C++, C, Java, Python, TypeScript, SQL, Linux, CMake, Git" height="40">
+**What I work with:** C++ · C · Java · Python · TypeScript · SQL · FFmpeg · Linux
 
-<br>
-
-### Work
-
-**[V7 Player](https://github.com/realityofai32-stack/PS4-IPTV-STREMIO)** &nbsp;<img src="https://img.shields.io/github/stars/realityofai32-stack/PS4-IPTV-STREMIO?style=flat-square&label=%E2%98%85&color=30363d" alt="Stars" align="center"> <img src="https://img.shields.io/github/downloads/realityofai32-stack/PS4-IPTV-STREMIO/total?style=flat-square&label=downloads&color=30363d" alt="Downloads" align="center">  
-Open-source 4K HDR media player for PS4, written in C++. GPU motion smoothing, picture restoration and audio processing, Stremio and IPTV support.
+**Elsewhere:** [V7 Player on Patreon](https://www.patreon.com/V7Player)
